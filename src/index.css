@@ -1,0 +1,22 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  max-width: 1200px;
+  min-height: 100vh;
+  padding: 20px 0;
+  direction: rtl;
+  font-family: "vazir";
+}
+
+@font-face {
+  font-family: "vazir";
+  src: url(./Vazirmatn/Vazirmatn-VariableFont_wght.ttf) format(trueType);
+}
+

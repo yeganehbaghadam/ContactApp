@@ -1,0 +1,21 @@
+.Searchbar {
+    display: flex;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+.Searchbar p {
+    font-size: 18px;
+}
+
+.Searchbar input {
+    font-size: 18px;
+    margin-right: 20px;
+    height: 40px;
+    width: 500px;
+    border-radius: 15px;
+    padding-right: 20px;
+    border: 2px solid #8523a9;
+    outline: none;
+}
+
